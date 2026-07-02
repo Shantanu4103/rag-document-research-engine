@@ -54,8 +54,6 @@ Create .env file:
 OPENAI_API_KEY=your_api_key_here
 4️⃣ Add Documents
 
-Place your PDF files inside:
-
 data/
 5️⃣ Create Vector Database
 python ingest.py
